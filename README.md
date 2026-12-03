@@ -35,8 +35,8 @@ CNN의 구성과 학습·평가 과정을 이해하기 위해 Keras와 PyTorch�
 
 ## 먼저 볼 자료
 
-1. [Keras Fashion-MNIST](notebooks/comparison/01_FashionMNIST_Keras_Adam.ipynb) / [PyTorch Fashion-MNIST](notebooks/comparison/03_FashionMNIST_PyTorch_Adam.ipynb): 두 프레임워크의 학습 코드 비교
-2. [가구 기본 모델](notebooks/comparison/05_Furniture_Keras_Adam_Baseline.ipynb) → [FC64 단계](notebooks/comparison/08_Furniture_Keras_Adam_FC64.ipynb): 구조 변경 과정
+1. [Keras Fashion-MNIST](notebooks/fashion-mnist/keras/01_FashionMNIST_Keras_Adam.ipynb) / [PyTorch Fashion-MNIST](notebooks/fashion-mnist/pytorch/03_FashionMNIST_PyTorch_Adam.ipynb): 두 프레임워크의 학습 코드 비교
+2. [가구 기본 모델](notebooks/furniture/keras/05_Furniture_Keras_Adam_Baseline.ipynb) → [FC64 단계](notebooks/furniture/keras/08_Furniture_Keras_Adam_FC64.ipynb): 구조 변경 과정
 3. [20개 실험 결과 표](results/comparison_summary.csv) / [통합 분석 코드](notebooks/analysis/compare_20_experiments.ipynb)
 4. [검증 변동 원인 분석](notebooks/analysis/furniture_cause_analysis.ipynb) / [실험 해석](docs/experiments.md)
 
@@ -50,7 +50,7 @@ CNN의 구성과 학습·평가 과정을 이해하기 위해 Keras와 PyTorch�
 
 ## 실행 방법
 
-Google Colab에서 `notebooks/comparison`의 노트북 하나를 열고 셀을 위에서 아래로 실행합니다.
+Google Colab에서 `notebooks/fashion-mnist/` 또는 `notebooks/furniture/`의 Keras·PyTorch 노트북을 열고 셀을 위에서 아래로 실행합니다.
 
 - Fashion-MNIST는 노트북의 데이터 로더를 사용합니다.
 - Furniture는 Google Drive의 `MyDrive/dataset/furniture.zip`이 필요합니다. 압축 내부에는 `train / valid / test`와 각 클래스 폴더가 있어야 합니다. 코드 주석 일부의 `val` 표기와 달리 실제 코드는 `valid`를 확인합니다.
@@ -60,7 +60,8 @@ Google Colab에서 `notebooks/comparison`의 노트북 하나를 열고 셀을 �
 ## 자료 구성
 
 ```text
-notebooks/comparison/  # 발표용 비교 실험 20개
+notebooks/fashion-mnist/  # Keras·PyTorch 비교 실험 4개
+notebooks/furniture/      # Keras·PyTorch 비교 실험 16개
 notebooks/analysis/    # 통합 분석 및 원인 분석
 results/comparison/   # 20개 실험의 평가 CSV
 results/cause_analysis/ # 원인 분석 3개 CSV

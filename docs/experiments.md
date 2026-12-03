@@ -2,7 +2,7 @@
 
 ## 비교 실험
 
-공통 조건은 Seed 42, 30 Epoch, Batch Size 64입니다. Fashion-MNIST 입력은 28×28, Furniture 입력은 128×128 RGB입니다. 개별 설정은 노트북 설정 셀과 각 summary.csv가 기준입니다.
+공통 조건은 Seed 42와 Batch Size 64입니다. 저장된 비교 결과 기준으로 Fashion-MNIST는 10 Epoch, Furniture는 30 Epoch입니다. Fashion-MNIST 입력은 28×28, Furniture 입력은 128×128 RGB입니다. 개별 설정은 노트북 설정 셀과 각 summary.csv가 기준입니다.
 
 Furniture는 기본 FC128·Dropout 0.3에서 시작하여 Dropout 0.5, SpatialDropout, FC64를 단계적으로 누적합니다. 변경에 따른 학습 곡선과 클래스별 지표를 비교하는 것이 목적입니다. 프레임워크별 수치 차이를 프레임워크 자체의 인과 효과로 단정하지 않습니다.
 
