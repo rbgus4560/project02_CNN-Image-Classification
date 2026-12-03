@@ -4,7 +4,7 @@
 
 ```text
 fashion-mnist/
-├── keras/
-├── pytorch/
-└── README.md
+├── keras/     # Keras Adam·SGD 비교
+├── pytorch/   # PyTorch Adam·SGD 비교
+└── README.md  # 현재 폴더의 구성 안내
 ```

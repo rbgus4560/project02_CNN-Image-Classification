@@ -4,8 +4,8 @@
 
 ```text
 cause_analysis/
-├── A1_Baseline/
-├── A2_No_BatchNorm/
-├── A3_Low_LR/
-└── README.md
+├── A1_Baseline/      # 기본 모델의 검증 변동 기록
+├── A2_No_BatchNorm/  # BatchNorm을 제거한 조건의 결과
+├── A3_Low_LR/        # 학습률을 낮춘 조건의 결과
+└── README.md         # 현재 폴더의 구성 안내
 ```

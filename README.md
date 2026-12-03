@@ -60,13 +60,24 @@ Google Colab에서 `notebooks/fashion-mnist/` 또는 `notebooks/furniture/`의 K
 ## 자료 구성
 
 ```text
-notebooks/fashion-mnist/  # Keras·PyTorch 비교 실험 4개
-notebooks/furniture/      # Keras·PyTorch 비교 실험 16개
-notebooks/analysis/    # 통합 분석 및 원인 분석
-results/comparison/   # 20개 실험의 평가 CSV
-results/cause_analysis/ # 원인 분석 3개 CSV
-assets/               # 학습 곡선·혼동 행렬 89개
-docs/                 # 실행 환경·실험 해석·자료 출처
+project02_CNN-Image-Classification/
+├── assets/                     # 학습·검증 곡선과 혼동 행렬 이미지
+├── docs/                       # 실행 환경, 실험 해석 및 자료 출처
+├── notebooks/                  # 학습 실험과 결과 분석 노트북
+│   ├── analysis/               # 실험 통합 비교와 가구 검증 변동 분석
+│   ├── fashion-mnist/          # 의류 10종 분류 실험 4개
+│   │   ├── keras/              # Keras Adam·SGD 비교
+│   │   └── pytorch/            # PyTorch Adam·SGD 비교
+│   └── furniture/              # 가구 5종 분류 실험 16개
+│       ├── keras/              # Keras Adam·SGD와 모델 구성 4단계 비교
+│       └── pytorch/            # PyTorch Adam·SGD와 모델 구성 4단계 비교
+├── results/                    # 실험 설정, 학습 이력 및 평가 결과
+│   ├── cause_analysis/         # 가구 검증 정확도 변동을 살펴본 추가 실험 3개
+│   ├── comparison/             # Fashion-MNIST·Furniture 비교 실험 20개의 개별 결과
+│   └── comparison_summary.csv  # 20개 실험의 설정과 테스트 결과 통합 표
+├── .gitignore                  # 데이터·가중치·임시 파일 제외 규칙
+├── README.md                   # 현재 폴더의 구성 안내
+└── requirements.txt            # Python 의존성 참고 목록
 ```
 
 ## 확인 범위

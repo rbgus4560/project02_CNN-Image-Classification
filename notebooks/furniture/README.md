@@ -4,7 +4,7 @@
 
 ```text
 furniture/
-├── keras/
-├── pytorch/
-└── README.md
+├── keras/     # Keras Adam·SGD와 모델 구성 4단계 비교
+├── pytorch/   # PyTorch Adam·SGD와 모델 구성 4단계 비교
+└── README.md  # 현재 폴더의 구성 안내
 ```
